@@ -1,0 +1,40 @@
+export default {
+  meta: {
+    title: "corem4thh — Estudio independiente de desarrollo digital",
+    description: "corem4thh es un estudio independiente de desarrollo digital que crea sitios web, software, bots y productos Web3.",
+  },
+  nav: { label: "principal", footer: "pie de página", work: "Proyectos", services: "Servicios", about: "Acerca de", contact: "Contacto", menuOpen: "abrir menú", menuClose: "cerrar menú", skip: "saltar al contenido" },
+  lang: { label: "idioma" },
+  theme: { dark: "tema oscuro" },
+  audio: {
+    mute: "silenciar música",
+    unmute: "activar música",
+    play: "reproducir música",
+    blocked: "sonido bloqueado, toca para activarlo",
+    unavailable: "música no disponible",
+    blockedToast: "Tu navegador bloqueó el sonido. Toca el icono de sonido para activarlo.",
+    unavailableToast: "No se pudo cargar el archivo de música.",
+  },
+  entrance: { label: "ESTUDIO DIGITAL / 001", titleA: "Las ideas se hacen", titleB: "realidad.", text: "Experiencias digitales. Software. Sistemas.", enter: "TOCA PARA ENTRAR", silent: "CONTINUAR SIN MÚSICA", est: "ESTUDIO INDEPENDIENTE" },
+  hero: { titleA: "Construimos lo que lleva tus ideas", titleB: "más lejos.", text: "Sitios web, software y sistemas digitales diseñados en torno a tus objetivos.", ctaWebsite: "Necesito un sitio web", ctaProduct: "Estoy creando un producto", now: "construyendo ahora" },
+  project: { label: "PROYECTO ACTUAL / 001", status: "EN DESARROLLO", description: "Plataforma de inteligencia del mercado cripto.", open: "abrir vyrnn" },
+  services: {
+    label: "SERVICIOS",
+    items: {
+      web: { name: "Desarrollo web", text: "Sitios web, landing pages y experiencias digitales." },
+      software: { name: "Desarrollo de software", text: "Software a medida, paneles y productos digitales." },
+      bots: { name: "Bots y automatización", text: "Bots, integraciones y flujos de trabajo automatizados." },
+      web3: { name: "Desarrollo Web3", text: "Interfaces blockchain y aplicaciones descentralizadas." },
+    },
+  },
+  about: {
+    label: "ACERCA DE",
+    title: "Un estudio impulsado por la curiosidad, hecho para lo que viene.",
+    text: "corem4thh es un estudio independiente de desarrollo digital centrado en crear sitios web, software y soluciones digitales a medida. El trabajo empieza con curiosidad por tu idea y termina en algo que funciona.",
+  },
+  process: { label: "PROCESO", steps: { discover: "Descubrir", plan: "Planificar", build: "Construir", launch: "Lanzar" } },
+  contact: { title: "¿Tienes algo que valga la pena construir?", text: "Hagámoslo realidad.", discord: "Únete a nuestro Discord", us: "Contáctanos" },
+  footer: { rights: "Todos los derechos reservados." },
+  toast: { copied: "Usuario de Discord copiado", manual: "Mi usuario de Discord" },
+  social: { discord: "Discord", github: "GitHub" },
+};
