@@ -1,0 +1,40 @@
+export default {
+  meta: {
+    title: "corem4thh — Unabhängiges Studio für digitale Entwicklung",
+    description: "corem4thh ist ein unabhängiges Studio für digitale Entwicklung und baut Websites, Software, Bots und Web3-Produkte.",
+  },
+  nav: { label: "Hauptmenü", footer: "Fußbereich", work: "Projekte", services: "Leistungen", about: "Über uns", contact: "Kontakt", menuOpen: "Menü öffnen", menuClose: "Menü schließen", skip: "Zum Inhalt springen" },
+  lang: { label: "Sprache" },
+  theme: { dark: "Dunkles Design" },
+  audio: {
+    mute: "Musik stummschalten",
+    unmute: "Musik einschalten",
+    play: "Musik abspielen",
+    blocked: "Ton blockiert, zum Aktivieren tippen",
+    unavailable: "Musik nicht verfügbar",
+    blockedToast: "Ihr Browser hat den Ton blockiert. Tippen Sie auf das Tonsymbol, um ihn zu aktivieren.",
+    unavailableToast: "Die Musikdatei konnte nicht geladen werden.",
+  },
+  entrance: { label: "DIGITALSTUDIO / 001", titleA: "Ideen werden", titleB: "Wirklichkeit.", text: "Digitale Erlebnisse. Software. Systeme.", enter: "TIPPEN ZUM EINTRETEN", silent: "OHNE MUSIK FORTFAHREN", est: "UNABHÄNGIGES STUDIO" },
+  hero: { titleA: "Wir bauen, was Ihre Ideen", titleB: "voranbringt.", text: "Websites, Software und digitale Systeme, ausgerichtet auf Ihre Ziele.", ctaWebsite: "Ich brauche eine Website", ctaProduct: "Ich baue ein Produkt", now: "aktuell in Arbeit" },
+  project: { label: "AKTUELLES PROJEKT / 001", status: "IN ENTWICKLUNG", description: "Plattform für Krypto-Marktanalysen.", open: "vyrnn öffnen" },
+  services: {
+    label: "LEISTUNGEN",
+    items: {
+      web: { name: "Webentwicklung", text: "Websites, Landingpages und digitale Erlebnisse." },
+      software: { name: "Softwareentwicklung", text: "Individuelle Software, Dashboards und digitale Produkte." },
+      bots: { name: "Bots & Automatisierung", text: "Bots, Integrationen und automatisierte Abläufe." },
+      web3: { name: "Web3-Entwicklung", text: "Blockchain-Oberflächen und dezentrale Anwendungen." },
+    },
+  },
+  about: {
+    label: "ÜBER UNS",
+    title: "Ein Studio, angetrieben von Neugier und gebaut für das, was kommt.",
+    text: "corem4thh ist ein unabhängiges Studio für digitale Entwicklung und konzentriert sich auf Websites, Software und maßgeschneiderte digitale Lösungen. Die Arbeit beginnt mit Neugier auf Ihre Idee und endet mit etwas, das funktioniert.",
+  },
+  process: { label: "ABLAUF", steps: { discover: "Entdecken", plan: "Planen", build: "Bauen", launch: "Starten" } },
+  contact: { title: "Haben Sie etwas, das es wert ist, gebaut zu werden?", text: "Setzen wir es um.", discord: "Unserem Discord beitreten", us: "Kontakt aufnehmen" },
+  footer: { rights: "Alle Rechte vorbehalten." },
+  toast: { copied: "Discord-Benutzername kopiert", manual: "Mein Discord-Benutzername" },
+  social: { discord: "Discord", github: "GitHub" },
+};

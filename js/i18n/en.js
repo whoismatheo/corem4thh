@@ -1,0 +1,40 @@
+export default {
+  meta: {
+    title: "corem4thh — Independent Digital Development Studio",
+    description: "corem4thh is an independent digital development studio building websites, software, bots and Web3 products.",
+  },
+  nav: { label: "main", footer: "footer", work: "Projects", services: "Services", about: "About", contact: "Contact", menuOpen: "open menu", menuClose: "close menu", skip: "skip to content" },
+  lang: { label: "language" },
+  theme: { dark: "dark theme" },
+  audio: {
+    mute: "mute music",
+    unmute: "unmute music",
+    play: "play music",
+    blocked: "sound blocked, tap to enable",
+    unavailable: "music unavailable",
+    blockedToast: "Your browser blocked the sound. Tap the sound icon to enable it.",
+    unavailableToast: "The music file could not be loaded.",
+  },
+  entrance: { label: "DIGITAL STUDIO / 001", titleA: "Ideas become", titleB: "reality.", text: "Digital experiences. Software. Systems.", enter: "TAP TO ENTER", silent: "CONTINUE WITHOUT MUSIC", est: "INDEPENDENT STUDIO" },
+  hero: { titleA: "We build what moves your ideas", titleB: "forward.", text: "Websites, software and digital systems designed around your goals.", ctaWebsite: "I need a website", ctaProduct: "I'm building a product", now: "now building" },
+  project: { label: "CURRENT PROJECT / 001", status: "IN DEVELOPMENT", description: "Crypto market intelligence platform.", open: "open vyrnn" },
+  services: {
+    label: "SERVICES",
+    items: {
+      web: { name: "Web Development", text: "Websites, landing pages and digital experiences." },
+      software: { name: "Software Development", text: "Custom software, dashboards and digital products." },
+      bots: { name: "Bots & Automation", text: "Bots, integrations and automated workflows." },
+      web3: { name: "Web3 Development", text: "Blockchain interfaces and decentralized applications." },
+    },
+  },
+  about: {
+    label: "ABOUT",
+    title: "A studio driven by curiosity, built for what's next.",
+    text: "corem4thh is an independent digital development studio focused on building websites, software and tailored digital solutions. The work starts with curiosity about your idea and ends with something that works.",
+  },
+  process: { label: "PROCESS", steps: { discover: "Discover", plan: "Plan", build: "Build", launch: "Launch" } },
+  contact: { title: "Have something worth building?", text: "Let's make it happen.", discord: "Join our Discord", us: "Contact us" },
+  footer: { rights: "All rights reserved." },
+  toast: { copied: "Discord username copied", manual: "My Discord username" },
+  social: { discord: "Discord", github: "GitHub" },
+};
