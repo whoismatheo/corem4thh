@@ -9,9 +9,18 @@
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="corem4thh">
+<meta property="og:url" content="https://corem4thh.vercel.app/">
 <meta property="og:title" content="corem4thh — independent digital development studio">
 <meta property="og:description" content="corem4thh is an independent digital development studio building websites, software, bots and Web3 products.">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://corem4thh.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="corem4thh, an ASCII night scene with a crescent moon, a city skyline and a cat">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="corem4thh — independent digital development studio">
+<meta name="twitter:description" content="corem4thh is an independent digital development studio building websites, software, bots and Web3 products.">
+<meta name="twitter:image" content="https://corem4thh.vercel.app/assets/og.png">
+<link rel="canonical" href="https://corem4thh.vercel.app/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,14 +47,20 @@
   <div class="entrance-bg" aria-hidden="true">
     <span class="cross" style="left:20px;top:20px"></span><span class="cross" style="right:20px;top:20px"></span>
     <span class="cross" style="left:20px;bottom:20px"></span><span class="cross" style="right:20px;bottom:20px"></span>
-    <span class="ring"></span>
+    
   </div>
   <div class="entrance-ui">
     <header class="e-head">
       <p class="e-mark">corem4thh</p>
       <p class="e-label"><span class="e-line"></span><span data-i18n="entrance.label">DIGITAL STUDIO / 001</span><span class="e-line"></span></p>
     </header>
-    <div class="iris-wrap"><div class="iris" id="iris" aria-hidden="true"></div></div>
+    <div class="scene-wrap">
+      <div class="scene" id="scene" role="img" aria-label="ASCII night scene" data-i18n-attr="aria-label:entrance.scene">
+        <pre class="scene-layer s-bg" aria-hidden="true"></pre>
+        <pre class="scene-layer s-lit" aria-hidden="true"></pre>
+        <pre class="scene-layer s-cat" aria-hidden="true"></pre>
+      </div>
+    </div>
     <div class="e-copy">
       <h1 class="e-title" id="entrance-title"><span data-i18n="entrance.titleA">Ideas become</span> <em data-i18n="entrance.titleB">reality.</em></h1>
       <p class="e-text" data-i18n="entrance.text">Digital experiences. Software. Systems.</p>
@@ -82,21 +97,35 @@
 <main id="main">
   <section class="hero" id="home">
     <div class="wrap hero-grid">
-      <p class="label hero-kicker" data-i18n="entrance.label">DIGITAL STUDIO / 001</p>
-      <h1 class="display"><span data-i18n="hero.titleA">We build what moves your ideas</span> <em data-i18n="hero.titleB">forward.</em></h1>
-      <div class="hero-side">
-        <p class="hero-text" data-i18n="hero.text">Websites, software and digital systems designed around your goals.</p>
-        <div class="hero-cta">
-          <a class="btn btn-accent" href="#contact"><span data-i18n="hero.ctaWebsite">I need a website</span><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-line" href="#contact"><span data-i18n="hero.ctaProduct">I'm building a product</span></a>
-        </div>
+      <div class="hero-top">
+        <p class="label hero-kicker" data-i18n="entrance.label">DIGITAL STUDIO / 001</p>
+        <a class="hero-scroll" href="#about"><span data-i18n="hero.scroll">scroll</span><svg viewBox="0 0 16 16" aria-hidden="true" width="14" height="14"><use href="#i-arrow" transform="rotate(90 8 8)"/></svg></a>
       </div>
-      <a class="hero-now" href="#work">
-        <span class="label" data-i18n="hero.now">now building</span>
-        <span class="hero-now-name">vyrnn</span>
-        <span class="hero-now-text" data-i18n="project.description">Crypto market intelligence platform.</span>
-        <span class="hero-now-link"><span data-i18n="project.status">IN DEVELOPMENT</span><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
+      <h1 class="display"><span data-i18n="hero.titleA">We build what moves your ideas</span> <em data-i18n="hero.titleB">forward.</em></h1>
+      <div class="hero-cols">
+        <div class="hero-side">
+          <p class="hero-text" data-i18n="hero.text">Websites, software and digital systems designed around your goals.</p>
+          <div class="hero-cta">
+            <a class="btn btn-accent" href="#contact"><span data-i18n="hero.ctaWebsite">I need a website</span><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-line" href="#contact"><span data-i18n="hero.ctaProduct">I'm building a product</span></a>
+          </div>
+        </div>
+        <div class="hero-what">
+          <p class="label" data-i18n="hero.what">what we build</p>
+          <ul>
+            <li><a href="#services" data-i18n="services.items.web.name">Web Development</a></li>
+            <li><a href="#services" data-i18n="services.items.software.name">Software Development</a></li>
+            <li><a href="#services" data-i18n="services.items.bots.name">Bots &amp; Automation</a></li>
+            <li><a href="#services" data-i18n="services.items.web3.name">Web3 Development</a></li>
+          </ul>
+        </div>
+        <a class="hero-now" href="#work">
+          <span class="label" data-i18n="hero.now">now building</span>
+          <span class="hero-now-name">vyrnn</span>
+          <span class="hero-now-text" data-i18n="project.description">Crypto market intelligence platform.</span>
+          <span class="hero-now-link"><span data-i18n="project.status">IN DEVELOPMENT</span><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -125,7 +154,7 @@
       </div>
       <a class="preview reveal" data-link="project" href="https://vyrnn.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="open vyrnn" data-i18n-attr="aria-label:project.open">
         <span class="preview-bar"><span>vyrnn.vercel.app</span></span>
-        <span class="preview-stage" id="preview-stage"></span>
+        <span class="preview-stage" id="preview-stage"><span class="preview-empty"><span class="preview-empty-name">vyrnn</span><span class="preview-empty-text" data-i18n="project.previewSoon">preview coming soon</span></span></span>
       </a>
     </div>
   </section>
@@ -144,8 +173,8 @@
         <p data-i18n="contact.text">Let's make it happen.</p>
       </div>
       <div class="contact-actions">
-        <a class="btn btn-accent" data-link="discord" href="https://discord.com/users/1365534462930063473" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg><span data-i18n="contact.discord">Join our Discord</span><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <button class="btn btn-line" type="button" data-copy="m4thhd3v"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="contact.us">Contact us</span></button>
+        <a class="btn btn-accent" data-link="discord" href="https://discord.com/users/1365534462930063473" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg><span data-i18n="contact.discord">Message me on Discord</span><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <button class="btn btn-line" type="button" data-copy="m4thhd3v"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="contact.us">Copy my username</span></button>
       </div>
     </div>
   </section>
@@ -160,10 +189,6 @@
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="foot-tools">
-      <div class="lang up">
-        <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="language" data-i18n-attr="aria-label:lang.label"><span class="lang-code">EN</span><svg viewBox="0 0 12 12" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-        <ul class="lang-list" role="listbox" aria-label="language" data-i18n-attr="aria-label:lang.label" hidden></ul>
-      </div>
       <a class="icon-btn" data-link="discord" href="https://discord.com/users/1365534462930063473" target="_blank" rel="noopener noreferrer" aria-label="discord" data-i18n-attr="aria-label:social.discord;title:social.discord" title="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg></a>
       <a class="icon-btn" data-link="github" href="https://github.com/whoismatheo" target="_blank" rel="noopener noreferrer" aria-label="github" data-i18n-attr="aria-label:social.github;title:social.github" title="github"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg></a>
     </div>

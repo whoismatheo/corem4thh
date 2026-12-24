@@ -15,9 +15,9 @@ export default {
     blockedToast: "Votre navigateur a bloqué le son. Touchez l'icône du son pour l'activer.",
     unavailableToast: "Le fichier musical n'a pas pu être chargé.",
   },
-  entrance: { label: "STUDIO NUMÉRIQUE / 001", titleA: "Les idées deviennent", titleB: "réalité.", text: "Expériences numériques. Logiciels. Systèmes.", enter: "TOUCHEZ POUR ENTRER", silent: "CONTINUER SANS MUSIQUE", est: "STUDIO INDÉPENDANT" },
-  hero: { titleA: "Nous construisons ce qui fait avancer vos", titleB: "idées.", text: "Sites web, logiciels et systèmes numériques conçus autour de vos objectifs.", ctaWebsite: "J'ai besoin d'un site web", ctaProduct: "Je crée un produit", now: "en construction" },
-  project: { label: "PROJET ACTUEL / 001", status: "EN DÉVELOPPEMENT", description: "Plateforme d'intelligence du marché crypto.", open: "ouvrir vyrnn" },
+  entrance: { label: "STUDIO NUMÉRIQUE / 001", titleA: "Les idées deviennent", titleB: "réalité.", text: "Expériences numériques. Logiciels. Systèmes.", enter: "TOUCHEZ POUR ENTRER", silent: "CONTINUER SANS MUSIQUE", est: "STUDIO INDÉPENDANT", scene: "Scène nocturne en ASCII : croissant de lune, étoiles, une ville et un chat" },
+  hero: { titleA: "Nous construisons ce qui fait avancer vos", titleB: "idées.", text: "Sites web, logiciels et systèmes numériques conçus autour de vos objectifs.", ctaWebsite: "J'ai besoin d'un site web", ctaProduct: "Je crée un produit", now: "en construction", what: "ce que nous construisons", scroll: "défiler" },
+  project: { label: "PROJET ACTUEL / 001", status: "EN DÉVELOPPEMENT", description: "Plateforme d'intelligence du marché crypto.", open: "ouvrir vyrnn", previewSoon: "aperçu bientôt disponible" },
   services: {
     label: "SERVICES",
     items: {
@@ -33,7 +33,7 @@ export default {
     text: "corem4thh est un studio indépendant de développement numérique, centré sur la création de sites web, de logiciels et de solutions numériques sur mesure. Le travail commence par la curiosité pour votre idée et finit par quelque chose qui fonctionne.",
   },
   process: { label: "PROCESSUS", steps: { discover: "Découvrir", plan: "Planifier", build: "Construire", launch: "Lancer" } },
-  contact: { title: "Un projet qui mérite d'être construit\u00a0?", text: "Faisons-le ensemble.", discord: "Rejoindre notre Discord", us: "Nous contacter" },
+  contact: { title: "Un projet qui mérite d'être construit\u00a0?", text: "Faisons-le ensemble.", discord: "Écrivez-moi sur Discord", us: "Copier mon pseudo" },
   footer: { rights: "Tous droits réservés." },
   toast: { copied: "Pseudo Discord copié", manual: "Mon pseudo Discord" },
   social: { discord: "Discord", github: "GitHub" },

@@ -15,9 +15,9 @@ export default {
     blockedToast: "Ihr Browser hat den Ton blockiert. Tippen Sie auf das Tonsymbol, um ihn zu aktivieren.",
     unavailableToast: "Die Musikdatei konnte nicht geladen werden.",
   },
-  entrance: { label: "DIGITALSTUDIO / 001", titleA: "Ideen werden", titleB: "Wirklichkeit.", text: "Digitale Erlebnisse. Software. Systeme.", enter: "TIPPEN ZUM EINTRETEN", silent: "OHNE MUSIK FORTFAHREN", est: "UNABHÄNGIGES STUDIO" },
-  hero: { titleA: "Wir bauen, was Ihre Ideen", titleB: "voranbringt.", text: "Websites, Software und digitale Systeme, ausgerichtet auf Ihre Ziele.", ctaWebsite: "Ich brauche eine Website", ctaProduct: "Ich baue ein Produkt", now: "aktuell in Arbeit" },
-  project: { label: "AKTUELLES PROJEKT / 001", status: "IN ENTWICKLUNG", description: "Plattform für Krypto-Marktanalysen.", open: "vyrnn öffnen" },
+  entrance: { label: "DIGITALSTUDIO / 001", titleA: "Ideen werden", titleB: "Wirklichkeit.", text: "Digitale Erlebnisse. Software. Systeme.", enter: "TIPPEN ZUM EINTRETEN", silent: "OHNE MUSIK FORTFAHREN", est: "UNABHÄNGIGES STUDIO", scene: "ASCII-Nachtszene: Mondsichel, Sterne, eine Skyline und eine Katze" },
+  hero: { titleA: "Wir bauen, was Ihre Ideen", titleB: "voranbringt.", text: "Websites, Software und digitale Systeme, ausgerichtet auf Ihre Ziele.", ctaWebsite: "Ich brauche eine Website", ctaProduct: "Ich baue ein Produkt", now: "aktuell in Arbeit", what: "was wir bauen", scroll: "scrollen" },
+  project: { label: "AKTUELLES PROJEKT / 001", status: "IN ENTWICKLUNG", description: "Plattform für Krypto-Marktanalysen.", open: "vyrnn öffnen", previewSoon: "Vorschau folgt" },
   services: {
     label: "LEISTUNGEN",
     items: {
@@ -33,7 +33,7 @@ export default {
     text: "corem4thh ist ein unabhängiges Studio für digitale Entwicklung und konzentriert sich auf Websites, Software und maßgeschneiderte digitale Lösungen. Die Arbeit beginnt mit Neugier auf Ihre Idee und endet mit etwas, das funktioniert.",
   },
   process: { label: "ABLAUF", steps: { discover: "Entdecken", plan: "Planen", build: "Bauen", launch: "Starten" } },
-  contact: { title: "Haben Sie etwas, das es wert ist, gebaut zu werden?", text: "Setzen wir es um.", discord: "Unserem Discord beitreten", us: "Kontakt aufnehmen" },
+  contact: { title: "Haben Sie etwas, das es wert ist, gebaut zu werden?", text: "Setzen wir es um.", discord: "Schreiben Sie mir auf Discord", us: "Benutzernamen kopieren" },
   footer: { rights: "Alle Rechte vorbehalten." },
   toast: { copied: "Discord-Benutzername kopiert", manual: "Mein Discord-Benutzername" },
   social: { discord: "Discord", github: "GitHub" },

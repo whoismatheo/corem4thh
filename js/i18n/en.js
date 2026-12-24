@@ -15,9 +15,9 @@ export default {
     blockedToast: "Your browser blocked the sound. Tap the sound icon to enable it.",
     unavailableToast: "The music file could not be loaded.",
   },
-  entrance: { label: "DIGITAL STUDIO / 001", titleA: "Ideas become", titleB: "reality.", text: "Digital experiences. Software. Systems.", enter: "TAP TO ENTER", silent: "CONTINUE WITHOUT MUSIC", est: "INDEPENDENT STUDIO" },
-  hero: { titleA: "We build what moves your ideas", titleB: "forward.", text: "Websites, software and digital systems designed around your goals.", ctaWebsite: "I need a website", ctaProduct: "I'm building a product", now: "now building" },
-  project: { label: "CURRENT PROJECT / 001", status: "IN DEVELOPMENT", description: "Crypto market intelligence platform.", open: "open vyrnn" },
+  entrance: { label: "DIGITAL STUDIO / 001", titleA: "Ideas become", titleB: "reality.", text: "Digital experiences. Software. Systems.", enter: "TAP TO ENTER", silent: "CONTINUE WITHOUT MUSIC", est: "INDEPENDENT STUDIO", scene: "ASCII night scene: a crescent moon, stars, a city skyline and a cat" },
+  hero: { titleA: "We build what moves your ideas", titleB: "forward.", text: "Websites, software and digital systems designed around your goals.", ctaWebsite: "I need a website", ctaProduct: "I'm building a product", now: "now building", what: "what we build", scroll: "scroll" },
+  project: { label: "CURRENT PROJECT / 001", status: "IN DEVELOPMENT", description: "Crypto market intelligence platform.", open: "open vyrnn", previewSoon: "preview coming soon" },
   services: {
     label: "SERVICES",
     items: {
@@ -33,7 +33,7 @@ export default {
     text: "corem4thh is an independent digital development studio focused on building websites, software and tailored digital solutions. The work starts with curiosity about your idea and ends with something that works.",
   },
   process: { label: "PROCESS", steps: { discover: "Discover", plan: "Plan", build: "Build", launch: "Launch" } },
-  contact: { title: "Have something worth building?", text: "Let's make it happen.", discord: "Join our Discord", us: "Contact us" },
+  contact: { title: "Have something worth building?", text: "Let's make it happen.", discord: "Message me on Discord", us: "Copy my username" },
   footer: { rights: "All rights reserved." },
   toast: { copied: "Discord username copied", manual: "My Discord username" },
   social: { discord: "Discord", github: "GitHub" },

@@ -63,3 +63,23 @@ test("the favicon is a PNG referenced from the html", () => {
 test("the audio path is unchanged", () => {
   assert.match(readFileSync(new URL("../js/config.js", import.meta.url), "utf8"), /src: "public\/audio\/ambient\.mp3"/);
 });
+
+test("contact offers only the personal discord profile and no join wording or email", () => {
+  const everything = html + JSON.stringify(languages.map((language) => language.dictionary));
+  assert.doesNotMatch(everything, /discord\.gg|join our|únete|beitreten|rejoindre|присоединяйтесь|mailto:|@[a-z0-9-]+\.[a-z]{2,}/i);
+  assert.match(html, /https:\/\/discord\.com\/users\/1365534462930063473/);
+});
+
+test("there is exactly one language selector", () => {
+  assert.equal((html.match(/<div class="lang"/g) ?? []).length, 1);
+  assert.equal((html.match(/class="lang-btn"/g) ?? []).length, 1);
+});
+
+test("open graph metadata and a 1200x630 image are present", () => {
+  for (const tag of ["og:title", "og:description", "og:image", "og:url"]) assert.match(html, new RegExp(`property="${tag}" content="[^"]+"`));
+  assert.match(html, /name="twitter:card" content="summary_large_image"/);
+  assert.match(html, /property="og:image" content="https:\/\/[^"]+\/assets\/og\.png"/);
+  const png = readFileSync(new URL("../assets/og.png", import.meta.url));
+  assert.equal(png.readUInt32BE(16), 1200);
+  assert.equal(png.readUInt32BE(20), 630);
+});

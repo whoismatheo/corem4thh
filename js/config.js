@@ -12,6 +12,6 @@ export const config = {
   },
   project: {
     url: "https://vyrnn.vercel.app",
-    screenshot: null,
+    screenshot: "assets/vyrnn.png",
   },
 };
